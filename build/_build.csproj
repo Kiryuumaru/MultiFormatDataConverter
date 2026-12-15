@@ -17,6 +17,7 @@
 	<ItemGroup>
 		<PackageReference Include="Nuke.Common" Version="10.1.0" />
 		<PackageReference Include="NukeBuildHelpers" Version="9.0.51" />
+		<PackageReference Include="YamlDotNet" Version="18.1.1" />
 	</ItemGroup>
 
 	<ItemGroup>
